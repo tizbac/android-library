@@ -34,7 +34,7 @@ public class AccountUtils {
 
     private static final String TAG = AccountUtils.class.getSimpleName();
 
-    public static final String WEBDAV_PATH_9_0 = "/remote.php/dav";
+    public static final String WEBDAV_PATH_9_0 = "/webdav";
     public static final String DAV_UPLOAD = "/remote.php/dav/uploads";
     public static final String STATUS_PATH = "/status.php";
 

@@ -29,7 +29,9 @@ class NextcloudUriDelegate(
         get() = userId?.let { UserIdEncoder.encode(it) }
 
     override val filesDavUri: Uri
-        get() = "$davUri/files/$userIdEncoded".toUri()
+        // linchange's drive has one authenticated WebDAV root per account; the
+        // credentials name the account, so there is no per-user segment.
+        get() = davUri.toUri()
     override val uploadUri: Uri
         get() = (baseUri.toString() + AccountUtils.DAV_UPLOAD).toUri()
     override val davUri: Uri
